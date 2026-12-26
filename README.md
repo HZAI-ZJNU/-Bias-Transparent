@@ -8,8 +8,8 @@ trajectory as a B-spline and adaptively reweights radar Doppler measurements whe
 geometry becomes directionally degenerate (e.g. a featureless corridor or tunnel, where
 LiDAR alone can't constrain motion along the corridor's own axis).
 
-This repo runs TRaIL-Odom (pinned as a submodule, unmodified by default — every change sits
-behind an opt-in flag) against the public Boxi dataset sequences (see
+This repo runs TRaIL-Odom (a submodule pinned at 062ea0b of our fork, which adds opt-in flags to
+upstream 667d7b4 — every change sits behind a flag whose default is upstream behaviour) against the public Boxi dataset sequences (see
 [chiyunnoh.github.io/TRaIL-Odom](https://chiyunnoh.github.io/TRaIL-Odom)) and the held-out
 GaRLILEO sequences, evaluates it against ground truth, and tests a series of falsifiable
 hypotheses about that adaptive reweighting. Every reported number traces to a script's
@@ -56,9 +56,30 @@ The running, dated account of what's been tried, what passed/failed, and why is 
 │   └── rviz/ , launch/     ROS launch/rviz assets
 ├── sim/toy_consistency.py  Phase -1 sanity simulation — falsification only, never evidence
 │                           about real data (see Part B of the guideline)
-└── ws/src/TRaIL-Odom       upstream submodule, pinned at 667d7b4132461db2c79e20521dfe5f51b35ffae8,
-                            branch research/consistency
+├── simulation/simulate_bias.py  synthetic simulation behind the paper's simulation figure
+│                           (pass-through law, weighting invariance, elevation calibration)
+└── ws/src/TRaIL-Odom       estimator submodule, pinned at 062ea0b3384b3bf4127ebe440985b3986e910396
+                            on branch research/consistency of
+                            https://github.com/wencabrel/TRaIL-Odom (a fork of upstream
+                            ChiyunNoh/TRaIL-Odom; branched from upstream 667d7b4, every added
+                            change behind an opt-in flag)
 ```
+
+## Which variant is which
+
+Variant names are the first argument of `scripts/run_seq.sh`.
+
+| Name in the paper | Variant | What it is |
+|---|---|---|
+| Baseline (released code) | `V4` | upstream defaults: every `TRAIL_RESEARCH_ABLATION_*` flag unset (Boxi runs also set the single-threaded executor flag) |
+| Ours-W | `PROXOBSEGW_KG` | observability-gated prior + elevation shrink (λ = 0.5) + scale-free gain + window cap (1.0 s) + knot guard |
+| Ours-F | `PROXOBSEGWF_KG` | Ours-W + floor gate (`RADAR_MIN_BODY_Z` = 0.0) |
+
+`PROXOBSEGW` and `PROXOBSEGWF` are the same without the knot guard (used in the earlier campaign).
+The rerun behind the main results is reps 601–603 of `V4`, `PROXOBSEGW_KG` and `PROXOBSEGWF_KG` on all
+13 sequences, run one at a time from repo 05f0845 with the submodule at 062ea0b. Its tables are in
+`results/summaries/rerun_601_603_tables.md` (per-run and per-sequence CSVs alongside; regenerate with
+`scripts/summarize_rerun_601_603.py`).
 
 ## Reproduce the toy simulation
 ```
