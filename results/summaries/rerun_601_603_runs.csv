@@ -1,0 +1,118 @@
+variant,name,dataset,sequence,rep,result,ate_m,guard_fires
+V4,V4 (baseline),Boxi,Airfield1,601,completed,0.176,0
+PROXOBSEGW_KG,Ours-W,Boxi,Airfield1,601,completed,0.085,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Airfield1,601,completed,0.084,0
+V4,V4 (baseline),Boxi,Airfield2,601,completed,0.138,0
+PROXOBSEGW_KG,Ours-W,Boxi,Airfield2,601,completed,0.526,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Airfield2,601,completed,0.19,0
+V4,V4 (baseline),Boxi,BikeTunnel1,601,completed,2.633,0
+PROXOBSEGW_KG,Ours-W,Boxi,BikeTunnel1,601,completed,1.027,0
+PROXOBSEGWF_KG,Ours-F,Boxi,BikeTunnel1,601,completed,0.641,0
+V4,V4 (baseline),Boxi,BikeTunnel2,601,stalled,,0
+PROXOBSEGW_KG,Ours-W,Boxi,BikeTunnel2,601,completed,0.521,0
+PROXOBSEGWF_KG,Ours-F,Boxi,BikeTunnel2,601,completed,0.304,0
+V4,V4 (baseline),Boxi,Park1,601,completed,0.707,0
+PROXOBSEGW_KG,Ours-W,Boxi,Park1,601,completed,0.15,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Park1,601,completed,0.349,0
+V4,V4 (baseline),Boxi,Park2,601,completed,1.428,0
+PROXOBSEGW_KG,Ours-W,Boxi,Park2,601,completed,0.3,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Park2,601,completed,0.377,0
+V4,V4 (baseline),GaRLILEO,Downstair,601,completed,0.11,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Downstair,601,completed,0.115,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Downstair,601,completed,0.11,0
+V4,V4 (baseline),GaRLILEO,CorriLoop,601,completed,0.097,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,CorriLoop,601,completed,0.096,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,CorriLoop,601,completed,0.099,0
+V4,V4 (baseline),GaRLILEO,BiCorridor,601,completed,0.305,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,BiCorridor,601,completed,0.264,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,BiCorridor,601,completed,0.247,0
+V4,V4 (baseline),GaRLILEO,SlopeStair,601,completed,0.59,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,SlopeStair,601,completed,0.622,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,SlopeStair,601,completed,0.62,0
+V4,V4 (baseline),GaRLILEO,Tunnel,601,completed,0.186,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Tunnel,601,completed,0.192,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Tunnel,601,completed,0.186,0
+V4,V4 (baseline),GaRLILEO,Overpass,601,completed,0.228,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Overpass,601,completed,0.234,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Overpass,601,completed,0.238,0
+V4,V4 (baseline),GaRLILEO,Quad,601,completed,0.96,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Quad,601,completed,0.878,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Quad,601,completed,0.953,0
+V4,V4 (baseline),Boxi,Airfield1,602,completed,0.178,0
+PROXOBSEGW_KG,Ours-W,Boxi,Airfield1,602,completed,0.086,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Airfield1,602,completed,0.101,0
+V4,V4 (baseline),Boxi,Airfield2,602,completed,0.15,0
+PROXOBSEGW_KG,Ours-W,Boxi,Airfield2,602,completed,0.166,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Airfield2,602,completed,0.173,0
+V4,V4 (baseline),Boxi,BikeTunnel1,602,completed,2.546,0
+PROXOBSEGW_KG,Ours-W,Boxi,BikeTunnel1,602,completed,1.192,0
+PROXOBSEGWF_KG,Ours-F,Boxi,BikeTunnel1,602,completed,0.759,0
+V4,V4 (baseline),Boxi,BikeTunnel2,602,stalled,,0
+PROXOBSEGW_KG,Ours-W,Boxi,BikeTunnel2,602,completed,0.509,0
+PROXOBSEGWF_KG,Ours-F,Boxi,BikeTunnel2,602,completed,0.222,0
+V4,V4 (baseline),Boxi,Park1,602,completed,0.618,0
+PROXOBSEGW_KG,Ours-W,Boxi,Park1,602,completed,0.317,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Park1,602,completed,0.375,0
+V4,V4 (baseline),Boxi,Park2,602,completed,1.35,0
+PROXOBSEGW_KG,Ours-W,Boxi,Park2,602,completed,0.328,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Park2,602,completed,0.411,0
+V4,V4 (baseline),GaRLILEO,Downstair,602,completed,0.109,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Downstair,602,completed,0.11,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Downstair,602,completed,0.113,0
+V4,V4 (baseline),GaRLILEO,CorriLoop,602,completed,0.101,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,CorriLoop,602,completed,0.096,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,CorriLoop,602,completed,0.101,0
+V4,V4 (baseline),GaRLILEO,BiCorridor,602,completed,0.582,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,BiCorridor,602,completed,0.28,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,BiCorridor,602,completed,0.257,0
+V4,V4 (baseline),GaRLILEO,SlopeStair,602,completed,0.614,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,SlopeStair,602,completed,0.603,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,SlopeStair,602,completed,0.609,0
+V4,V4 (baseline),GaRLILEO,Tunnel,602,completed,0.195,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Tunnel,602,completed,0.202,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Tunnel,602,completed,0.186,0
+V4,V4 (baseline),GaRLILEO,Overpass,602,completed,0.238,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Overpass,602,completed,0.233,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Overpass,602,completed,0.242,0
+V4,V4 (baseline),GaRLILEO,Quad,602,completed,0.913,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Quad,602,completed,0.892,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Quad,602,completed,0.873,0
+V4,V4 (baseline),Boxi,Airfield1,603,completed,0.187,0
+PROXOBSEGW_KG,Ours-W,Boxi,Airfield1,603,completed,0.092,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Airfield1,603,completed,0.09,0
+V4,V4 (baseline),Boxi,Airfield2,603,completed,0.143,0
+PROXOBSEGW_KG,Ours-W,Boxi,Airfield2,603,completed,0.19,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Airfield2,603,completed,0.501,0
+V4,V4 (baseline),Boxi,BikeTunnel1,603,completed,1.257,0
+PROXOBSEGW_KG,Ours-W,Boxi,BikeTunnel1,603,completed,1.031,0
+PROXOBSEGWF_KG,Ours-F,Boxi,BikeTunnel1,603,completed,0.922,0
+V4,V4 (baseline),Boxi,BikeTunnel2,603,stalled,,0
+PROXOBSEGW_KG,Ours-W,Boxi,BikeTunnel2,603,completed,0.56,0
+PROXOBSEGWF_KG,Ours-F,Boxi,BikeTunnel2,603,completed,0.241,0
+V4,V4 (baseline),Boxi,Park1,603,completed,0.739,0
+PROXOBSEGW_KG,Ours-W,Boxi,Park1,603,completed,0.154,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Park1,603,completed,0.329,0
+V4,V4 (baseline),Boxi,Park2,603,completed,1.534,0
+PROXOBSEGW_KG,Ours-W,Boxi,Park2,603,completed,0.511,0
+PROXOBSEGWF_KG,Ours-F,Boxi,Park2,603,completed,0.307,0
+V4,V4 (baseline),GaRLILEO,Downstair,603,completed,0.114,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Downstair,603,completed,0.112,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Downstair,603,completed,0.111,0
+V4,V4 (baseline),GaRLILEO,CorriLoop,603,completed,0.099,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,CorriLoop,603,completed,0.101,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,CorriLoop,603,completed,0.101,0
+V4,V4 (baseline),GaRLILEO,BiCorridor,603,completed,0.251,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,BiCorridor,603,completed,0.283,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,BiCorridor,603,completed,0.247,0
+V4,V4 (baseline),GaRLILEO,SlopeStair,603,completed,0.621,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,SlopeStair,603,completed,0.62,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,SlopeStair,603,completed,0.597,0
+V4,V4 (baseline),GaRLILEO,Tunnel,603,completed,0.189,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Tunnel,603,completed,0.186,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Tunnel,603,completed,0.186,0
+V4,V4 (baseline),GaRLILEO,Overpass,603,completed,0.227,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Overpass,603,completed,0.221,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Overpass,603,completed,0.238,0
+V4,V4 (baseline),GaRLILEO,Quad,603,completed,0.951,0
+PROXOBSEGW_KG,Ours-W,GaRLILEO,Quad,603,completed,0.922,0
+PROXOBSEGWF_KG,Ours-F,GaRLILEO,Quad,603,completed,0.946,0
